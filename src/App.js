@@ -8,7 +8,7 @@ function App() {
     <Authenticator>
       {({ user, signOut }) => (
         <main>
-          <h1>Hello {user.username}</h1>
+          <h1>gud afternoon hi{user.username}</h1>
           <button onClick={signOut}>Sign out</button>
         </main>
       )}
