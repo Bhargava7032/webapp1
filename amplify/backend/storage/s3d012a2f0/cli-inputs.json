@@ -1,0 +1,13 @@
+{
+  "resourceName": "s3d012a2f0",
+  "policyUUID": "d012a2f0",
+  "bucketName": "web2d76bcf570854f0dacdfc44c1f00881b",
+  "storageAccess": "auth",
+  "guestAccess": [],
+  "authAccess": [
+    "CREATE_AND_UPDATE",
+    "READ"
+  ],
+  "triggerFunction": "S3Triggerf3833763",
+  "groupAccess": {}
+}

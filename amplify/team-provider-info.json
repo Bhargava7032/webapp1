@@ -1,0 +1,32 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-web-dev-8f19f-authRole",
+      "UnauthRoleArn": "arn:aws:iam::628799988953:role/amplify-web-dev-8f19f-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::628799988953:role/amplify-web-dev-8f19f-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-web-dev-8f19f-deployment",
+      "UnauthRoleName": "amplify-web-dev-8f19f-unauthRole",
+      "StackName": "amplify-web-dev-8f19f",
+      "StackId": "arn:aws:cloudformation:us-east-1:628799988953:stack/amplify-web-dev-8f19f/5366b940-fcd5-11f0-9f8e-0affc1185b3d",
+      "AmplifyAppId": "d3851qh5mqkdur"
+    },
+    "categories": {
+      "auth": {
+        "web15c1323b": {}
+      },
+      "function": {
+        "S3Triggerf3833763": {
+          "deploymentBucketName": "amplify-web-dev-8f19f-deployment",
+          "s3Key": "amplify-builds/S3Triggerf3833763-2f676d7432457a736239-build.zip"
+        }
+      },
+      "api": {
+        "web": {}
+      },
+      "storage": {
+        "s3d012a2f0": {}
+      }
+    }
+  }
+}
